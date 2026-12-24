@@ -1,26 +1,19 @@
-# werewolf-assistant-files
-Source files for werewolf-assistant website.
+# Werewolf Assistant
 
-## Project setup
+A phone-friendly assistant for moderating Werewolf games.
+
+- Track players, roles, notes and who is alive
+- Follow a step-by-step night wizard, with a history of every night
+- Build a deck by player count, difficulty and advantage, then deal it to players
+- Show players a QR code that explains every card in the deck
+
+## Development
+
 ```
 npm install
+npx playwright install chromium
+npm run dev
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
-
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
-
+Run every check with `npm run check`, and mutation tests with `npm run test:mutation`.
+See [CLAUDE.md](CLAUDE.md) for the architecture, conventions and deployment steps.

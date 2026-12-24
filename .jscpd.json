@@ -1,0 +1,7 @@
+{
+  "threshold": 2,
+  "minTokens": 60,
+  "minLines": 6,
+  "reporters": ["console"],
+  "ignore": ["**/domain/roles.ts"]
+}
